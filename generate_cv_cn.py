@@ -17,23 +17,23 @@ import os
 
 OUTPUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "YuanyuanXu_CV_CN.pdf")
 
-FONT_DIR = "C:/Windows/Fonts"
+FONT_DIRS = [os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts"), "C:/Windows/Fonts"]
 
 def try_register(name, filenames, subfont=0):
     for fn in filenames:
-        p = os.path.join(FONT_DIR, fn)
-        if os.path.exists(p):
-            try:
-                pdfmetrics.registerFont(TTFont(name, p, subfontIndex=subfont))
-                print(f"  Registered {name} from {fn}")
-                return True
-            except Exception as e:
-                print(f"  Failed {fn}: {e}")
+        for _d in FONT_DIRS:
+            p = os.path.join(_d, fn)
+            if os.path.exists(p):
+                try:
+                    pdfmetrics.registerFont(TTFont(name, p, subfontIndex=subfont))
+                    return True
+                except Exception as e:
+                    print(f"  Failed {fn}: {e}")
     return False
 
 # Microsoft YaHei (微软雅黑) - elegant sans-serif
-ok_r = try_register('YHRegular', ['msyh.ttc', 'msyh.ttf', 'MicrosoftYaHei.ttf'], subfont=0)
-ok_b = try_register('YHBold', ['msyhbd.ttc', 'msyhbd.ttf', 'MicrosoftYaHeiBold.ttf'], subfont=0)
+ok_r = try_register('YHRegular', ['NotoSansSC-CV-Regular.ttf', 'msyh.ttc', 'msyh.ttf', 'MicrosoftYaHei.ttf'], subfont=0)
+ok_b = try_register('YHBold', ['NotoSansSC-CV-Bold.ttf', 'msyhbd.ttc', 'msyhbd.ttf', 'MicrosoftYaHeiBold.ttf'], subfont=0)
 
 if not ok_r:
     # Fallback to SimHei (sans-serif Chinese)
@@ -44,9 +44,9 @@ if not ok_b:
     ok_b = try_register('YHBold', ['msyh.ttc', 'msyh.ttf', 'simhei.ttf', 'SimHei.ttf'], subfont=0)
 
 # Also register Calibri for Latin text
-try_register('CalibriR', ['calibri.ttf', 'Calibri.ttf'])
-try_register('CalibriB', ['calibrib.ttf'])
-try_register('CalibriI', ['calibrii.ttf'])
+try_register('CalibriR', ['Carlito-Regular.ttf', 'calibri.ttf', 'Calibri.ttf'])
+try_register('CalibriB', ['Carlito-Bold.ttf', 'calibrib.ttf'])
+try_register('CalibriI', ['Carlito-Italic.ttf', 'calibrii.ttf'])
 
 FONT_R = 'YHRegular'
 FONT_B = 'YHBold'
@@ -140,12 +140,12 @@ def build_cv():
         P(f'创意与批判研究学院。导师：Prof. Aleksandra Dulic（教授，FCCS）和 Prof. Patricia Lasserre（副教授，计算机科学）。研究方向：与原住民社区共同设计教育游戏以促进环境韧性。全额资助：OGRS (CAD $40,000/年) 及 IDPT 学费减免。2026年10月30日通过博士候选人资格考试。')
     ])
     entry("2020 \u2013 2023", [
-        P(f'<font name="{B}">工学硕士 (M.Eng.)</font>','entry_title'),
+        P(f'<font name="{B}">机械硕士（专业学位）</font>','entry_title'),
         P('同济大学设计创意学院，上海'),
         P('全额奖学金 (¥32,000)。毕业典礼代表发言 (2023)。')
     ])
     entry("2016 \u2013 2020", [
-        P(f'<font name="{B}">文学学士 (B.A.)</font>','entry_title'),
+        P(f'<font name="{B}">艺术学学士</font>','entry_title'),
         P('华东理工大学，上海'),
         P('GPA: 3.7/4.0，连续四年专业排名第一。国家奖学金 (前0.2%, ¥8,000)。成思危名誉校长奖学金 (前1%)。特等学业奖学金 (连续5学期)。年度人物提名。「榜样力量」代言人。上海市优秀毕业生 (前2%)。毕业典礼代表发言 (2020)。')
     ])
@@ -157,6 +157,9 @@ def build_cv():
 
     # ---- \u8bba\u6587\u53d1\u8868 ----
     section("\u8bba\u6587\u53d1\u8868")
+
+    subsec("撰写中")
+    entry("", [pub("<b>Y. Xu</b>, Z. Sun, C. Zhen","CHI 如何评估大语言模型中介系统：547 项评估的范围综述与编码审计","论文撰写中")], sp=3)
 
     subsec("\u671f\u520a\u8bba\u6587")
     for a,t,v,d in [
@@ -251,6 +254,7 @@ def build_cv():
     section("\u5b66\u672f\u670d\u52a1")
     story.append(P(
         f'<font name="{B}">ACM \u4eba\u56e0\u4e0e\u8ba1\u7b97\u7cfb\u7edf\u4f1a\u8bae (CHI)</font> \u2014 \u6770\u51fa\u5ba1\u7a3f\u4eba\u7279\u522b\u8ba4\u53ef\uff0c\u4e09\u6b21\uff082025\u5e74\u4e24\u6b21\uff0c2026\u5e74\u4e00\u6b21\uff09<br/>'
+        f'<font name="{B}">\u56fd\u9645\u8ba1\u7b97\u673a\u5b66\u4f1a\u667a\u80fd\u7528\u6237\u754c\u9762\u4f1a\u8bae (ACM IUI)</font> \u2014 \u6d77\u62a5\u4e0e\u6f14\u793a\u5206\u4f1a\u7a0b\u5e8f\u59d4\u5458\u4f1a\u59d4\u5458\uff082027\uff09<br/>'
         f'<font name="{B}">ACM \u4ea4\u4e92\u7cfb\u7edf\u8bbe\u8ba1\u4f1a\u8bae (DIS)</font> &nbsp;&nbsp; <font name="{B}">ACM \u521b\u9020\u529b\u4e0e\u8ba4\u77e5\u4f1a\u8bae (C&amp;C)</font><br/>'
         f'<font name="{B}">ACM \u7528\u6237\u754c\u9762\u8f6f\u4ef6\u4e0e\u6280\u672f\u7814\u8ba8\u4f1a (UIST)</font> &nbsp;&nbsp; <font name="{B}">ACM \u773c\u52a8\u8ffd\u8e2a\u7814\u7a76\u4e0e\u5e94\u7528\u7814\u8ba8\u4f1a (ETRA)</font><br/>'
         f'<font name="{B}">ACM \u4ea4\u4e92\u5a92\u4f53\u4f53\u9a8c\u56fd\u9645\u4f1a\u8bae (IMX)</font> &nbsp;&nbsp; <font name="{B}">ACM \u5bf9\u8bdd\u7528\u6237\u754c\u9762\u4f1a\u8bae (CUI)</font><br/>'

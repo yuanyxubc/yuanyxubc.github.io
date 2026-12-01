@@ -18,24 +18,25 @@ import os
 OUTPUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "YuanyuanXu_CV.pdf")
 
 # --- Register elegant sans-serif fonts ---
-FONT_DIR = "C:/Windows/Fonts"
+FONT_DIRS = [os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts"), "C:/Windows/Fonts"]
 
 def try_register(name, filenames, subfont=0):
     for fn in filenames:
-        p = os.path.join(FONT_DIR, fn)
-        if os.path.exists(p):
-            try:
-                pdfmetrics.registerFont(TTFont(name, p, subfontIndex=subfont))
-                return True
-            except:
-                pass
+        for _d in FONT_DIRS:
+            p = os.path.join(_d, fn)
+            if os.path.exists(p):
+                try:
+                    pdfmetrics.registerFont(TTFont(name, p, subfontIndex=subfont))
+                    return True
+                except Exception as e:
+                    print(f"  Failed {fn}: {e}")
     return False
 
 # Try Calibri first (elegant, modern), then Segoe UI, then Helvetica (built-in)
 has_calibri = (
-    try_register('SansRegular', ['calibri.ttf', 'Calibri.ttf']) and
-    try_register('SansBold', ['calibrib.ttf', 'Calibri Bold.ttf', 'calibri-bold.ttf']) and
-    try_register('SansItalic', ['calibrii.ttf', 'Calibri Italic.ttf', 'calibri-italic.ttf'])
+    try_register('SansRegular', ['Carlito-Regular.ttf', 'calibri.ttf', 'Calibri.ttf']) and
+    try_register('SansBold', ['Carlito-Bold.ttf', 'calibrib.ttf', 'Calibri Bold.ttf', 'calibri-bold.ttf']) and
+    try_register('SansItalic', ['Carlito-Italic.ttf', 'calibrii.ttf', 'Calibri Italic.ttf', 'calibri-italic.ttf'])
 )
 
 if not has_calibri:
@@ -142,7 +143,7 @@ def build_cv():
         P("Faculty of Creative &amp; Critical Studies. Co-supervised by Prof. Aleksandra Dulic (Professor, FCCS) and Prof. Patricia Lasserre (Associate Professor, Computer Science). Research: co-designing educational games with Indigenous communities for environmental resilience. Fully funded: OGRS (CAD $40,000/year) and IDPT tuition award. Advanced to Ph.D. candidacy on 30 October 2026.")
     ])
     entry("2020 \u2013 2023", [
-        P("<b>M.Eng. in Design</b>",'entry_title'),
+        P("<b>Master of Mechanical Engineering</b>",'entry_title'),
         P("<i>Tongji University, Shanghai \u2014 College of Design and Innovation</i>",'entry_italic'),
         P("Full Scholarship (\u00a532,000). Graduate Commencement Speaker (2023).")
     ])
@@ -159,6 +160,9 @@ def build_cv():
 
     # ---- PUBLICATIONS ----
     section("Publications")
+
+    subsec("In Preparation")
+    entry("", [pub("<b>Y. Xu</b>, Z. Sun, C. Zhen","What CHI Measures in LLM-Mediated Systems: A Scoping Review and Coding Audit of 547 Evaluations","Manuscript in preparation")], sp=3)
 
     subsec("Journal Articles")
     for a,t,v,d in [
@@ -253,6 +257,7 @@ def build_cv():
     section("Academic Service")
     story.append(P(
         "<b>ACM Conference on Human Factors in Computing Systems (CHI)</b> \u2014 Special Recognition for Outstanding Reviewing, three times (two in 2025, one in 2026)<br/>"
+        "<b>ACM Conference on Intelligent User Interfaces (ACM IUI)</b> \u2014 Program Committee Member, Posters &amp; Demos tracks (2027)<br/>"
         "<b>ACM Conference on Designing Interactive Systems (DIS)</b> &nbsp;&nbsp; <b>ACM Creativity and Cognition (C&amp;C)</b><br/>"
         "<b>ACM Symposium on User Interface Software and Technology (UIST)</b> &nbsp;&nbsp; <b>ACM Symposium on Eye Tracking Research and Applications (ETRA)</b><br/>"
         "<b>ACM International Conference on Interactive Media Experiences (IMX)</b> &nbsp;&nbsp; <b>ACM Conference on Conversational User Interfaces (CUI)</b><br/>"
