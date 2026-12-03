@@ -224,6 +224,11 @@ def build_cv():
         P('\u4e0d\u5217\u98a0\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66'),
         P('Beaver Worlds\u9879\u76ee\uff1a\u53c2\u4e0e\u5f0f\u6e38\u620f\u8bbe\u8ba1\uff0c\u7528\u4e8eOkanagan\u6c34\u8d44\u6e90\u6cbb\u7406\u4e0e\u539f\u4f4f\u6c11\u77e5\u8bc6\u4f20\u64ad\u3002')
     ])
+    entry("2026年9月 – 至今", [
+        P(f'<font name="{B}">研究生研究与开放教育资源助理</font>','entry_title'),
+        P('UBC 奥肯纳根校区图书馆与教学与学习中心'),
+        P('参与「Gen AI in the Circle: Honouring Indigenous Voices」开放教育资源项目，主题为生成式人工智能与原住民知识体系的交叉。工作包括文献综述与环境扫描、与原住民社区伙伴的沟通协调、多媒体内容的故事板规划，以及 Pressbooks 平台的发布与维护。')
+    ])
     entry("2026\u5e741\u6708 \u2013 \u81f3\u4eca", [
         P(f'<font name="{B}">\u52a9\u6559 \u2014 CCS 325: \u4eba\u5de5\u667a\u80fd\u4e0e\u521b\u610f</font>','entry_title'),
         P('\u4e0d\u5217\u98a0\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66'),

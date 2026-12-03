@@ -227,6 +227,11 @@ def build_cv():
         P("<i>University of British Columbia</i>",'entry_italic'),
         P("Beaver Worlds Project: participatory game design for Okanagan water governance and Indigenous knowledge mobilisation.")
     ])
+    entry("Sep 2026 \u2013 present", [
+        P("<b>Graduate Research and OER Assistant</b>",'entry_title'),
+        P("<i>UBC Okanagan Library and Centre for Teaching and Learning</i>",'entry_italic'),
+        P("Gen AI in the Circle: Honouring Indigenous Voices. Supporting an Open Educational Resource on generative AI and Indigenous knowledge systems: literature reviews and environmental scans, community partner coordination, multimedia storyboarding, and Pressbooks publishing.")
+    ])
     entry("Jan 2026 \u2013 present", [
         P("<b>Teaching Assistant \u2014 CCS 325: AI &amp; Creativity</b>",'entry_title'),
         P("<i>University of British Columbia</i>",'entry_italic'),
