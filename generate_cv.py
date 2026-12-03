@@ -161,9 +161,6 @@ def build_cv():
     # ---- PUBLICATIONS ----
     section("Publications")
 
-    subsec("In Preparation")
-    entry("", [pub("<b>Y. Xu</b>, Z. Sun, C. Zhen","What CHI Measures in LLM-Mediated Systems: A Scoping Review and Coding Audit of 547 Evaluations","Manuscript in preparation")], sp=3)
-
     subsec("Journal Articles")
     for a,t,v,d in [
         ("<b>Y. Xu</b>, Z. Sun, C. Zhen, Y.-S. Lin, T.H. Sarker, M. Thorogood, P. Lasserre, A. Dulic","From Engagement to Resilience: A Systematic Review of Game-Based Learning for Environmental Resilience","Sustainability, 18(5), 2305, 2026","doi.org/10.3390/su18052305"),

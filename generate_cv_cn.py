@@ -158,9 +158,6 @@ def build_cv():
     # ---- \u8bba\u6587\u53d1\u8868 ----
     section("\u8bba\u6587\u53d1\u8868")
 
-    subsec("撰写中")
-    entry("", [pub("<b>Y. Xu</b>, Z. Sun, C. Zhen","CHI 如何评估大语言模型中介系统：547 项评估的范围综述与编码审计","论文撰写中")], sp=3)
-
     subsec("\u671f\u520a\u8bba\u6587")
     for a,t,v,d in [
         ("<b>Y. Xu</b>, Z. Sun, C. Zhen, Y.-S. Lin, T.H. Sarker, M. Thorogood, P. Lasserre, A. Dulic","\u4ece\u53c2\u4e0e\u5230\u97e7\u6027\uff1a\u57fa\u4e8e\u6e38\u620f\u7684\u73af\u5883\u97e7\u6027\u5b66\u4e60\u7cfb\u7edf\u7efc\u8ff0","Sustainability, 18(5), 2305, 2026","doi.org/10.3390/su18052305"),
