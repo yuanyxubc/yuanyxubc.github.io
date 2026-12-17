@@ -137,7 +137,7 @@ def build_cv():
     entry("2025 \u2013 2029", [
         P(f'<font name="{B}">\u8de8\u5b66\u79d1\u7814\u7a76\u535a\u58eb\u5019\u9009\u4eba (Ph.D. Candidate)</font>','entry_title'),
         P(f'\u4e0d\u5217\u98a0\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66 (University of British Columbia)'),
-        P(f'跨学科研究生项目 (IGS)。导师：Prof. Aleksandra Dulic（教授，FCCS）和 Prof. Patricia Lasserre（副教授，计算机科学）。研究方向：与 Syilx 社群及教育工作者共同设计教育游戏，将奥肯纳根多元水知识带入 K–12 气候教育。全额资助：OGRS (CAD $40,000/年) 及 IDPT 学费减免。2026年10月30日通过博士候选人资格考试。')
+        P(f'跨学科研究生项目 (IGS)。导师：Prof. Aleksandra Dulic（教授，FCCS）和 Prof. Patricia Lasserre（副教授，计算机科学）。研究方向：游戏化学习与学习成效评估。全奖：OGRS (CAD $40,000/年) 及 IDPT 学费减免。2026年10月30日通过博士候选人资格考试，正式成为博士候选人 (Ph.D. Candidate)。')
     ])
     entry("2020 \u2013 2023", [
         P(f'<font name="{B}">机械硕士（专业学位）</font>','entry_title'),
@@ -209,6 +209,11 @@ def build_cv():
         P('上海大学 \u2014 温哥华电影学院 (VFS)'),
         P('独立设计并讲授游戏UI/UX模块，内容涵盖游戏界面设计基础、像素风格美学、Figma生产流程与UI设计规范文档。')
     ])
+    entry("2026年9月 – 至今", [
+        P(f'<font name="{B}">研究生研究与开放教育资源助理</font>','entry_title'),
+        P('UBC 奥肯纳根校区图书馆与教学与学习中心'),
+        P('参与「Gen AI in the Circle: Honouring Indigenous Voices」开放教育资源项目，主题为生成式人工智能与原住民知识体系的交叉。工作包括文献综述与环境扫描、与原住民社区伙伴的沟通协调、多媒体内容的故事板规划，以及 Pressbooks 平台的发布与维护。')
+    ])
     entry("2025 \u2013 2027", [
         P(f'<font name="{B}">学生研究员 \u2014 SSHRC 洞察基金</font>','entry_title'),
         P('不列颠哥伦比亚大学'),
@@ -224,20 +229,15 @@ def build_cv():
         P('\u4e0d\u5217\u98a0\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66'),
         P('Beaver Worlds\u9879\u76ee\uff1a\u53c2\u4e0e\u5f0f\u6e38\u620f\u8bbe\u8ba1\uff0c\u7528\u4e8eOkanagan\u6c34\u8d44\u6e90\u6cbb\u7406\u4e0e\u539f\u4f4f\u6c11\u77e5\u8bc6\u4f20\u64ad\u3002')
     ])
-    entry("2026年9月 – 至今", [
-        P(f'<font name="{B}">研究生研究与开放教育资源助理</font>','entry_title'),
-        P('UBC 奥肯纳根校区图书馆与教学与学习中心'),
-        P('参与「Gen AI in the Circle: Honouring Indigenous Voices」开放教育资源项目，主题为生成式人工智能与原住民知识体系的交叉。工作包括文献综述与环境扫描、与原住民社区伙伴的沟通协调、多媒体内容的故事板规划，以及 Pressbooks 平台的发布与维护。')
-    ])
     entry("2026\u5e741\u6708 \u2013 \u81f3\u4eca", [
         P(f'<font name="{B}">\u52a9\u6559 \u2014 CCS 325: \u4eba\u5de5\u667a\u80fd\u4e0e\u521b\u610f</font>','entry_title'),
         P('\u4e0d\u5217\u98a0\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66'),
-        P('\u8bc4\u5206\u3001\u8f85\u5bfc\u8bfe\u3001\u5b66\u751f\u53cd\u9988\uff0c\u5f15\u5bfc\u751f\u6210\u5f0fAI\u4e0e\u521b\u610f\u7f16\u7a0b\u6d3b\u52a8\u3002')
+        P('\u8bc4\u5206\u3001\u8f85\u5bfc\u8bfe\u3001\u5b66\u751f\u53cd\u9988\uff0c\u5f15\u5bfc\u751f\u6210\u5f0fAI\u4e0e\u521b\u610f\u7f16\u7a0b\u6d3b\u52a8\u3002课程规模 200 人。')
     ])
     entry("2025\u5e7412\u6708 \u2013 2026\u5e742\u6708", [
         P(f'<font name="{B}">\u8bc4\u5206\u5458 (Marker) \u2014 CCS 330\uff1a\u6e38\u620f\u8bbe\u8ba1</font>','entry_title'),
         P('\u4e0d\u5217\u98a0\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66'),
-        P('\u8d1f\u8d23\u6e38\u620f\u8bbe\u8ba1\u8bfe\u7a0b\u7684\u4f5c\u4e1a\u8bc4\u5206\u4e0e\u4e66\u9762\u53cd\u9988\u3002')
+        P('\u8d1f\u8d23\u6e38\u620f\u8bbe\u8ba1\u8bfe\u7a0b\u7684\u4f5c\u4e1a\u8bc4\u5206\u4e0e\u4e66\u9762\u53cd\u9988\u3002课程规模 150 人。')
     ])
     entry("2018 \u2013 2020", [
         P(f'<font name="{B}">\u52a9\u6559 \u2014 \u8bbe\u8ba1\u56fe\u5b66\uff08\u4e0a\u6d77\u5e02\u7cbe\u54c1\u8bfe\u7a0b\uff09</font>','entry_title'),
@@ -250,7 +250,6 @@ def build_cv():
     entry("2022 \u2013 2023", [P(f'<font name="{B}">\u4ea7\u54c1\u7ecf\u7406</font> \u2014 SAP Labs\uff0cSAP Analytics Cloud\uff0c\u4e0a\u6d77','entry_title'), P('\u7528\u6237\u4f53\u9a8c\u4e0e\u5206\u6790\u9879\u76ee\u4e3b\u5bfc\uff1b\u4e3a\u4f01\u4e1a\u7528\u6237\u7ec4\u7ec7\u7814\u8ba8\u4f1a\uff1b\u6f14\u793a\u4e0e\u7528\u6237\u6d4b\u8bd5\u3002')])
     entry("2020", [P(f'<font name="{B}">\u4ea7\u54c1\u7ecf\u7406\u5b9e\u4e60\u751f</font> \u2014 \u897f\u95e8\u5b50\uff0c\u667a\u80fd\u57fa\u7840\u8bbe\u65bd\uff0c\u4e0a\u6d77','entry_title'), P('\u897f\u95e8\u5b508PT\u914d\u7535\u67dc\u5ba2\u6237\u57f9\u8bad\u4e0e\u9500\u552e\u652f\u6301\u3002')])
     entry("2020", [P(f'<font name="{B}">UX\u8bbe\u8ba1\u5e08\u5b9e\u4e60\u751f</font> \u2014 \u4e0a\u6d77\u5bb6\u5316\uff0c\u6d88\u8d39\u54c1\uff0c\u4e0a\u6d77','entry_title'), P('\u7528\u6237\u7814\u7a76\u4e0e\u6d88\u8d39\u54c1\u6570\u5b57\u5e73\u53f0\u7528\u6237\u4f53\u9a8c\u8bbe\u8ba1\u3002')])
-    entry("2017 \u2013 2019", [P(f'<font name="{B}">\u8054\u5408\u521b\u59cb\u4eba</font> \u2014 \u4eab\u73a9 SharePlay\uff0c\u4e0a\u6d77','entry_title'), P('\u5a31\u4e50\u8bbe\u5907\u5171\u4eab\u5e73\u53f0\u3002\u521b\u9752\u6625\u5168\u56fd\u91d1\u5956\u3002')])
 
     # ---- \u5b66\u672f\u670d\u52a1 ----
     section("\u5b66\u672f\u670d\u52a1")
@@ -290,10 +289,6 @@ def build_cv():
 
     # ---- \u7814\u7a76\u8d44\u52a9 ----
     section("\u7814\u7a76\u8d44\u52a9\u4e0e\u5956\u5b66\u91d1")
-    entry("2025", [
-        P(f'<font name="{B}">Okanagan\u7814\u7a76\u751f\u5956\u5b66\u91d1 (OGRS) + \u56fd\u9645\u535a\u58eb\u90e8\u5206\u5b66\u8d39\u51cf\u514d (IDPT)</font>','entry_title'),
-        P('\u4e0d\u5217\u98a0\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66\u30024\u5e74\u535a\u58eb\u8d44\u52a9\u3002')
-    ])
     entry("2025 \u2013 2027", [
         P(f'<font name="{B}">\u52a0\u62ff\u5927\u793e\u4f1a\u79d1\u5b66\u4e0e\u4eba\u6587\u7814\u7a76\u59d4\u5458\u4f1a (SSHRC) \u6d1e\u5bdf\u57fa\u91d1 \u2014 CAD 313,360</font>','entry_title'),
         P('\u5b66\u751f\u7814\u7a76\u5458\u3002\u300cOkanagan WaterFutures: Experiential Games for Water Responsibility\u300d')

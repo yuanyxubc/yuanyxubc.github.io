@@ -140,7 +140,7 @@ def build_cv():
     entry("2025 \u2013 2029", [
         P("<b>Ph.D. Candidate in Interdisciplinary Studies</b>",'entry_title'),
         P("<i>University of British Columbia</i>",'entry_italic'),
-        P("Interdisciplinary Graduate Studies (IGS). Co-supervised by Prof. Aleksandra Dulic (Professor, FCCS) and Prof. Patricia Lasserre (Associate Professor, Computer Science). Research: co-designing educational games with Syilx community partners and educators to carry Okanagan Diverse Water Knowledge into K–12 climate learning. Fully funded: OGRS (CAD $40,000/year) and IDPT tuition award. Advanced to Ph.D. candidacy on 30 October 2026.")
+        P("Interdisciplinary Graduate Studies (IGS). Co-supervised by Prof. Aleksandra Dulic (Professor, FCCS) and Prof. Patricia Lasserre (Associate Professor, Computer Science). Research: game-based learning and learning outcome evaluation. Fully funded: OGRS (CAD $40,000/year) and IDPT tuition award. Advanced to Ph.D. candidacy on 30 October 2026.")
     ])
     entry("2020 \u2013 2023", [
         P("<b>Master of Mechanical Engineering</b>",'entry_title'),
@@ -212,6 +212,11 @@ def build_cv():
         P("<i>Shanghai University \u2014 Vancouver Film School (VFS)</i>",'entry_italic'),
         P("Designed and delivered a standalone Game UI/UX module covering game interface fundamentals, pixel art aesthetics, Figma production workflow, and UI design specification documents.")
     ])
+    entry("Sep 2026 \u2013 present", [
+        P("<b>Graduate Research and OER Assistant</b>",'entry_title'),
+        P("<i>UBC Okanagan Library and Centre for Teaching and Learning</i>",'entry_italic'),
+        P("Gen AI in the Circle: Honouring Indigenous Voices. Supporting an Open Educational Resource on generative AI and Indigenous knowledge systems: literature reviews and environmental scans, community partner coordination, multimedia storyboarding, and Pressbooks publishing.")
+    ])
     entry("2025 \u2013 2027", [
         P("<b>Student Researcher \u2014 SSHRC Insight Grant</b>",'entry_title'),
         P("<i>University of British Columbia</i>",'entry_italic'),
@@ -227,20 +232,15 @@ def build_cv():
         P("<i>University of British Columbia</i>",'entry_italic'),
         P("Beaver Worlds Project: participatory game design for Okanagan water governance and Indigenous knowledge mobilisation.")
     ])
-    entry("Sep 2026 \u2013 present", [
-        P("<b>Graduate Research and OER Assistant</b>",'entry_title'),
-        P("<i>UBC Okanagan Library and Centre for Teaching and Learning</i>",'entry_italic'),
-        P("Gen AI in the Circle: Honouring Indigenous Voices. Supporting an Open Educational Resource on generative AI and Indigenous knowledge systems: literature reviews and environmental scans, community partner coordination, multimedia storyboarding, and Pressbooks publishing.")
-    ])
     entry("Jan 2026 \u2013 present", [
         P("<b>Teaching Assistant \u2014 CCS 325: AI &amp; Creativity</b>",'entry_title'),
         P("<i>University of British Columbia</i>",'entry_italic'),
-        P("Grading, tutorial sessions, student feedback, facilitating activities on generative AI and creative coding.")
+        P("Grading, tutorial sessions, student feedback, facilitating activities on generative AI and creative coding. Course size: 200 students.")
     ])
     entry("Dec 2025 \u2013 Feb 2026", [
         P("<b>Marker \u2014 CCS 330: Game Design</b>",'entry_title'),
         P("<i>University of British Columbia</i>",'entry_italic'),
-        P("Grading assignments and providing written feedback for a game design course.")
+        P("Grading assignments and providing written feedback for a game design course. Course size: 150 students.")
     ])
     entry("2018 \u2013 2020", [
         P("<b>Teaching Assistant \u2014 Design Graphics (Shanghai Municipal Premium Course)</b>",'entry_title'),
@@ -253,7 +253,6 @@ def build_cv():
     entry("2022 \u2013 2023", [P("<b>Product Manager \u2014 iXp Program</b> \u2014 <i>SAP Labs, SAP Analytics Cloud, Shanghai</i>",'entry_title'), P("Led UX and analytics initiatives; organised workshops; facilitated demos and user testing.")])
     entry("2020", [P("<b>Product Manager Intern</b> \u2014 <i>Siemens, Intelligent Infrastructure, Shanghai</i>",'entry_title'), P("Customer training for Siemens Distribution Panel Model 8PT.")])
     entry("2020", [P("<b>UX Designer Intern</b> \u2014 <i>Shanghai Jahwa, Consumer Products</i>",'entry_title'), P("User research and UX design for consumer product digital platforms.")])
-    entry("2017 \u2013 2019", [P("<b>Co-founder</b> \u2014 <i>SharePlay, Shanghai</i>",'entry_title'), P("Recreational equipment sharing platform. National Gold Award, China Youth Innovation and Entrepreneurship Competition.")])
 
     # ---- ACADEMIC SERVICE ----
     section("Academic Service")
@@ -293,10 +292,6 @@ def build_cv():
 
     # ---- RESEARCH FUNDING ----
     section("Research Grants &amp; Fellowships")
-    entry("2025", [
-        P("<b>Okanagan Graduate Research Scholarship (OGRS) + International Doctoral Partial Tuition Award (IDPT)</b>",'entry_title'),
-        P('University of British Columbia. 4-year doctoral funding.')
-    ])
     entry("2025 \u2013 2027", [
         P("<b>SSHRC Insight Grant \u2014 CAD 313,360</b>",'entry_title'),
         P('Student Researcher. "Okanagan WaterFutures: Experiential Games for Water Responsibility" (PIs: Aleksandra Dulic, Miles Thorogood, Patricia Lasserre, Anna Warwick)')
