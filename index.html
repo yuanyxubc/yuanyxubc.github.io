@@ -610,6 +610,131 @@ body.lang-cn .name-block .cn-name {
   .award-item .year { min-width: unset; }
 }
 
+/* ── MOBILE FIRST SCREEN (phones only), minimal text-first layout ──
+   Type scale: 28 name / 18 research line / 15 body, list and meta
+   Spacing scale: 8 / 16 / 24 / 32 */
+.m-head { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.m-desc, .m-intro, .m-list { display: none; }
+@media (max-width: 600px) { .sidebar .m-long { display: none; } }
+@media (min-width: 601px) { .sidebar .m-short { display: none; } }
+@media (max-width: 600px) {
+  .sidebar {
+    display: flex; flex-direction: column; align-items: stretch;
+    padding: 32px 24px 24px; text-align: left; position: relative;
+  }
+  .sidebar .tagline, .sidebar .affiliation, .sidebar nav { display: none; }
+
+  .m-head { flex-direction: row; align-items: center; gap: 16px; padding-right: 96px; }
+  .profile-photo {
+    width: 56px; height: 56px; min-width: 56px; min-height: 56px;
+    margin: 0; border: 0; box-shadow: none; align-self: center;
+  }
+  .name-block { align-items: flex-start; width: auto; flex: 1; min-width: 0; }
+  .sidebar h1, body.lang-cn .name-block .cn-name {
+    font-size: 28px; line-height: 1.15; margin: 0; text-align: left; white-space: nowrap;
+  }
+  .sidebar h1 { font-weight: 400; color: var(--text); }
+  .sidebar .cn-name, body.lang-cn .name-block h1 {
+    font-size: 15px; line-height: 1.4; margin: 2px 0 0; text-align: left;
+    font-weight: 400; letter-spacing: 0; color: var(--text-secondary);
+  }
+  body.lang-cn .name-block .cn-name { font-weight: 500; letter-spacing: 1px; color: var(--text); margin: 0; }
+
+  .lang-toggle { position: absolute; top: 40px; right: 24px; margin: 0; width: max-content; }
+
+  .m-desc {
+    display: block; margin: 24px 0 0;
+    font-size: 18px; line-height: 1.45; font-weight: 600; color: var(--accent);
+  }
+  .m-intro {
+    display: block; margin: 8px 0 0;
+    font-size: 15px; line-height: 1.6; color: var(--text);
+  }
+  .m-list { display: block; list-style: none; margin: 24px 0 0; padding: 0; border-top: 1px solid var(--border); }
+  .m-list a {
+    display: flex; justify-content: space-between; align-items: center;
+    min-height: 48px; border-bottom: 1px solid var(--border);
+    font-size: 15px; color: var(--text); text-decoration: none; cursor: pointer;
+  }
+  .m-list a.on { color: var(--accent); font-weight: 600; }
+  .m-ar { color: var(--accent); font-size: 17px; }
+
+  .sidebar-links {
+    justify-content: flex-start; gap: 8px;
+    margin: 24px 0 0; padding: 0; border: 0;
+  }
+  .sidebar-links a { width: 44px; height: 44px; }
+}
+
+
+/* ── ROLE LINE under the name (all sizes) ── */
+.role-line { order: 2; font-size: 14px; color: var(--accent); font-weight: 600; margin-top: 2px; }
+@media (max-width: 600px) {
+  .role-line { font-size: 14px; margin-top: 4px; }
+}
+
+/* ── DESKTOP VERSION C (wider than a phone): one narrow column, text first ── */
+@media (min-width: 601px) {
+  .wrapper { flex-direction: column; max-width: 800px; padding: 0 40px; min-height: 0; }
+  .sidebar {
+    width: 100%; min-width: 0; height: auto; position: relative; top: auto;
+    padding: 64px 0 0; border: 0; overflow: visible;
+    display: flex; flex-direction: column; align-items: stretch; text-align: left;
+  }
+  .sidebar .tagline, .sidebar .affiliation, .sidebar nav { display: none; }
+  .m-head { flex-direction: row; align-items: center; gap: 20px; padding-right: 110px; }
+  .profile-photo {
+    width: 80px; height: 80px; min-width: 80px; min-height: 80px;
+    margin: 0; border: 0; box-shadow: none; align-self: center;
+  }
+  .name-block { align-items: flex-start; width: auto; flex: 1; min-width: 0; }
+  .sidebar h1, body.lang-cn .name-block .cn-name {
+    font-size: 36px; line-height: 1.1; margin: 0; text-align: left; white-space: nowrap;
+    font-weight: 400; color: var(--text); letter-spacing: 0;
+  }
+  .sidebar .cn-name, body.lang-cn .name-block h1 {
+    font-size: 16px; line-height: 1.4; margin: 2px 0 0; text-align: left;
+    font-family: var(--font-body); font-weight: 400; letter-spacing: 0; color: var(--text-secondary);
+  }
+  body.lang-cn .name-block .cn-name { font-family: var(--font-cn), var(--font-display); font-weight: 500; letter-spacing: 1px; }
+  .role-line { font-size: 15px; margin-top: 4px; }
+  .lang-toggle { position: absolute; top: 72px; right: 0; margin: 0; width: max-content; }
+
+  .m-desc { display: block; margin: 32px 0 0; font-size: 20px; line-height: 1.45; font-weight: 600; color: var(--accent); }
+  .m-intro { display: block; margin: 10px 0 0; font-size: 16px; line-height: 1.7; color: var(--text); }
+
+  .sidebar-links { order: 0; justify-content: flex-start; gap: 8px; margin: 20px 0 0; padding: 0; border: 0; }
+  .sidebar-links a { width: 36px; height: 36px; }
+
+  .m-list {
+    display: flex; flex-wrap: wrap; gap: 4px 28px; list-style: none;
+    margin: 28px 0 0; padding: 14px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  }
+  .m-list a { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; color: var(--text); cursor: pointer; white-space: nowrap; }
+  .m-head { order: 0; } .m-desc { order: 1; } .m-intro { order: 2; } .sidebar-links { order: 3; } .m-list { order: 4; }
+  .m-list a:hover { color: var(--accent); }
+  .m-list a.on { color: var(--accent); font-weight: 600; }
+  .m-ar { color: var(--accent); }
+
+  .main { border-left: 0; padding-left: 0; min-height: 0; }
+  .page { padding: 36px 0 80px; }
+}
+
+
+/* Desktop: latest news under the intro; phones keep the one-screen layout */
+.d-news { display: none; }
+@media (min-width: 601px) {
+  .d-news { display: block; order: 3; margin: 28px 0 0; }
+  .d-news-h { font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-secondary); margin: 0 0 6px; font-family: var(--font-body); }
+  body.lang-cn .d-news-h { letter-spacing: 2px; }
+  .d-news .news-list { margin: 0; }
+  .d-more-btn { margin-top: 8px; background: none; border: 0; padding: 4px 0; font: inherit; font-size: 15px; color: var(--accent); cursor: pointer; }
+  .d-more-btn:hover { text-decoration: underline; }
+  .sidebar-links { order: 4; }
+  .m-list { order: 5; }
+  #about h3[data-i18n="h_news"], #about .news-list { display: none; }
+}
+
 /* ── SUBTLE GRAIN ── */
 .main::before {
   content: '';
@@ -688,10 +813,13 @@ body.lang-cn #about h2, body.lang-cn #publications h2, body.lang-cn #experience 
 
 <!-- ════ SIDEBAR ════ -->
 <aside class="sidebar">
+  <div class="m-head">
   <div class="profile-photo"><img src="photo.jpg" alt="Yuanyuan Xu"></div>
   <div class="name-block">
     <h1>Yuanyuan Xu</h1>
     <div class="cn-name">徐园园</div>
+    <div class="role-line" data-i18n="role_line">Ph.D. Candidate</div>
+  </div>
   </div>
   <div class="tagline" data-i18n="tagline">
     Game-Based Learning
@@ -701,6 +829,23 @@ body.lang-cn #about h2, body.lang-cn #publications h2, body.lang-cn #experience 
     Interdisciplinary Studies<br>
     University of British Columbia
   </div>
+  <p class="m-desc" data-i18n="m_desc">Game-based learning and learning outcome evaluation</p>
+  <p class="m-intro m-short" data-i18n="m_intro">I am a Ph.D. candidate in Interdisciplinary Studies at University of British Columbia. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking.</p>
+  <p class="m-intro m-long" data-i18n="m_intro_long">I am a Ph.D. candidate in Interdisciplinary Studies at University of British Columbia, co-supervised by Dr. Aleksandra Dulic and Dr. Patricia Lasserre. As a student researcher, I take part in two major Canadian federally funded projects: the SSHRC Insight Grant Okanagan WaterFutures, and the NSERC CREATE training program CITech. Before UBC, I earned a Master of Engineering in Design from Tongji University's College of Design and Innovation. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking.</p>
+  <div class="d-news">
+    <h3 class="d-news-h" data-i18n="h_news_top">News</h3>
+    <ul class="news-list d-top"></ul>
+    <ul class="news-list d-rest" hidden></ul>
+    <button type="button" class="d-more-btn" onclick="toggleNews()"></button>
+  </div>
+  <ul class="m-list">
+    <li><a id="m-cv" href="YuanyuanXu_CV.pdf" target="_blank"><span>CV</span><span class="m-ar">→</span></a></li>
+    <li><a id="m-recipes" href="recipes/?lang=en"><span data-i18n="m_recipes">My recipes</span><span class="m-ar">→</span></a></li>
+    <li><a href="#publications" data-page="publications" onclick="mShow('publications'); return false;"><span data-i18n="m_pub">Publications</span><span class="m-ar">→</span></a></li>
+    <li><a href="#experience" data-page="experience" onclick="mShow('experience'); return false;"><span data-i18n="m_exp">Experience</span><span class="m-ar">→</span></a></li>
+    <li><a href="#service" data-page="service" onclick="mShow('service'); return false;"><span data-i18n="m_service">Service and Awards</span><span class="m-ar">→</span></a></li>
+    <li><a href="#about" data-page="about" class="on" onclick="mShow('about'); return false;"><span data-i18n="m_about">About</span><span class="m-ar">→</span></a></li>
+  </ul>
   <div class="lang-toggle">
     <button class="active" onclick="setLang('en')">EN</button>
     <button onclick="setLang('cn')">中</button>
@@ -778,55 +923,55 @@ body.lang-cn #about h2, body.lang-cn #publications h2, body.lang-cn #experience 
   <ul class="news-list" data-i18n="news_list">
     <li>
       <span class="news-date">Nov 2026</span>
-      <span class="news-text">Joining the <strong>Program Committee</strong> for the <strong>Posters &amp; Demos tracks</strong> at the <strong>ACM Conference on Intelligent User Interfaces (ACM IUI) 2027</strong><span class="badge green">Upcoming</span></span>
+      <span class="news-text">🔍 Joining the <strong>Program Committee</strong> for the <strong>Posters &amp; Demos tracks</strong> at the <strong>ACM Conference on Intelligent User Interfaces (ACM IUI) 2027</strong><span class="badge green">Upcoming</span></span>
     </li>
     <li>
       <span class="news-date">Oct 2026</span>
-      <span class="news-text">Passed the <strong>Ph.D. candidacy examination</strong> on <strong>30 October 2026</strong> — now a <strong>Ph.D. Candidate</strong> in Interdisciplinary Studies at UBC</span>
+      <span class="news-text">🎓 Passed the <strong>Ph.D. candidacy examination</strong> on <strong>30 October 2026</strong> — now a <strong>Ph.D. Candidate</strong> in Interdisciplinary Studies at UBC</span>
     </li>
     <li>
       <span class="news-date">Oct 2026</span>
-      <span class="news-text">Two papers accepted at <strong>ACM CHI PLAY 2026</strong> (York, UK, Nov 2026) are now published in the <strong>Companion Proceedings of CHI PLAY 2026</strong>: <strong><em>"You Were Never Meant to Win": A Taxonomy of Scripted Loss in Digital Games</em></strong> (<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>) and <strong><em>Sound as the Score: Designing Progressive Audio Layering as Embodied Music Reward</em></strong> (<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>)</span>
+      <span class="news-text">📄 Two papers accepted at <strong>ACM CHI PLAY 2026</strong> (York, UK, Nov 2026) are now published in the <strong>Companion Proceedings of CHI PLAY 2026</strong>: <strong><em>"You Were Never Meant to Win": A Taxonomy of Scripted Loss in Digital Games</em></strong> (<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>) and <strong><em>Sound as the Score: Designing Progressive Audio Layering as Embodied Music Reward</em></strong> (<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>)</span>
     </li>
     <li>
       <span class="news-date">Sep 2026</span>
-      <span class="news-text">Joined <strong>Gen AI in the Circle: Honouring Indigenous Voices</strong> as a <strong>Graduate Research and OER Assistant</strong> at the <strong>UBC Okanagan Library</strong> and the <strong>Centre for Teaching and Learning</strong> — building an open educational resource on generative AI and Indigenous knowledge systems</span>
+      <span class="news-text">💼 Joined <strong>Gen AI in the Circle: Honouring Indigenous Voices</strong> as a <strong>Graduate Research and OER Assistant</strong> at the <strong>UBC Okanagan Library</strong> and the <strong>Centre for Teaching and Learning</strong> — building an open educational resource on generative AI and Indigenous knowledge systems</span>
     </li>
     <li>
       <span class="news-date">Jul 2026</span>
-      <span class="news-text">Served as <strong>Lecturer</strong> for <strong>Game UI/UX Design</strong> at <strong>Shanghai University — Vancouver Film School (VFS)</strong>, teaching game interface design and Figma workflow in Shanghai — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">Course Materials →</a></span>
+      <span class="news-text">👩‍🏫 Served as <strong>Lecturer</strong> for <strong>Game UI/UX Design</strong> at <strong>Shanghai University — Vancouver Film School (VFS)</strong>, teaching game interface design and Figma workflow in Shanghai — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">Course Materials →</a></span>
     </li>
     <li>
       <span class="news-date">Jul 2026</span>
-      <span class="news-text">Presented <strong><em>Beaver World: Decolonizing Climate Education through Place-Based Interactive Simulation</em></strong> at <strong>ACM SIGGRAPH 2026 Educator's Forum</strong>, Los Angeles Convention Center — 20-minute invited talk</span>
+      <span class="news-text">🎤 Presented <strong><em>Beaver World: Decolonizing Climate Education through Place-Based Interactive Simulation</em></strong> at <strong>ACM SIGGRAPH 2026 Educator's Forum</strong>, Los Angeles Convention Center — 20-minute invited talk</span>
     </li>
     <li>
       <span class="news-date">Jun 2026</span>
-      <span class="news-text">Presented at the <strong>Digital Games Research Association Conference (DiGRA) 2026</strong> in Ireland — Doctoral Consortium and Education Session</span>
+      <span class="news-text">🎤 Presented at the <strong>Digital Games Research Association Conference (DiGRA) 2026</strong> in Ireland — Doctoral Consortium and Education Session</span>
     </li>
     <li>
       <span class="news-date">Jun 2026</span>
-      <span class="news-text">Three papers presented at the <strong>Digital Games Research Association Conference (DiGRA) 2026</strong>: <em>The Absent Teacher in Eco-Games</em>, <em>From Resource to Kin</em> (first-authored), and <em>Re-evaluating Hyper-Realism in VR Game Design</em> (co-authored)</span>
+      <span class="news-text">📄 Three papers presented at the <strong>Digital Games Research Association Conference (DiGRA) 2026</strong>: <em>The Absent Teacher in Eco-Games</em>, <em>From Resource to Kin</em> (first-authored), and <em>Re-evaluating Hyper-Realism in VR Game Design</em> (co-authored)</span>
     </li>
     <li>
       <span class="news-date">Jun 2026</span>
-      <span class="news-text">Presented <em>Mapping Ecological Empathy</em> at <strong>HCI International Conference (HCII) 2026</strong>, Palais des congrès de Montréal (three papers published in Springer LNCS/CCIS)</span>
+      <span class="news-text">🎤 Presented <em>Mapping Ecological Empathy</em> at <strong>HCI International Conference (HCII) 2026</strong>, Palais des congrès de Montréal (three papers published in Springer LNCS/CCIS)</span>
     </li>
     <li>
       <span class="news-date">Apr 2026</span>
-      <span class="news-text">Received a <strong>Special Recognition for Outstanding Reviewing</strong> at <strong>ACM Conference on Human Factors in Computing Systems (CHI) 2026</strong></span>
+      <span class="news-text">🏆 Received a <strong>Special Recognition for Outstanding Reviewing</strong> at <strong>ACM Conference on Human Factors in Computing Systems (CHI) 2026</strong></span>
     </li>
     <li>
       <span class="news-date">Mar 2026</span>
-      <span class="news-text">Paper published in <strong>Sustainability</strong>: <a href="https://doi.org/10.3390/su18052305" target="_blank">systematic review on game-based learning for environmental resilience</a></span>
+      <span class="news-text">📄 Paper published in <strong>Sustainability</strong>: <a href="https://doi.org/10.3390/su18052305" target="_blank">systematic review on game-based learning for environmental resilience</a></span>
     </li>
     <li>
       <span class="news-date">Aug 2025</span>
-      <span class="news-text">Presented at <strong>ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques (SIGGRAPH) 2025</strong>, Vancouver — "Situated Bodies, Wandering Minds" (Birds of a Feather Session)</span>
+      <span class="news-text">🎤 Presented at <strong>ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques (SIGGRAPH) 2025</strong>, Vancouver — "Situated Bodies, Wandering Minds" (Birds of a Feather Session)</span>
     </li>
     <li>
       <span class="news-date">Apr 2025</span>
-      <span class="news-text">Received two <strong>Special Recognitions for Outstanding Reviewing</strong> at <strong>ACM Conference on Human Factors in Computing Systems (CHI) 2025</strong></span>
+      <span class="news-text">🏆 Received two <strong>Special Recognitions for Outstanding Reviewing</strong> at <strong>ACM Conference on Human Factors in Computing Systems (CHI) 2025</strong></span>
     </li>
   </ul>
 </section>
@@ -1247,11 +1392,27 @@ function showPage(id) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
+function mShow(id) {
+  const link = document.querySelector('.sidebar nav a[onclick*="' + id + '"]');
+  if (link) link.click();
+  document.querySelectorAll('.m-list a[data-page]').forEach(a => a.classList.toggle('on', a.dataset.page === id));
+  if (window.innerWidth <= 600) setTimeout(() => document.getElementById(id).scrollIntoView({ behavior: 'smooth' }), 350);
+}
+
 /* ── i18n Translation System ── */
 const i18n = {
   cn: {
     // Sidebar
     tagline: '游戏化学习',
+    m_desc: '游戏化学习与学习成效评估',
+    m_intro: '我是 UBC 跨学科研究博士候选人。我说上海话、普通话和英文，喜欢做中餐和烘焙。',
+    m_intro_long: '我是 UBC 跨学科研究博士候选人，联合导师为 Aleksandra Dulic 博士和 Patricia Lasserre 博士。我作为学生研究员参与加拿大联邦重点资助项目：SSHRC 洞察基金 Okanagan WaterFutures，以及 NSERC CREATE 合作研究培训计划 CITech。此前我在同济大学设计创意学院获得机械硕士专业学位。我说上海话、普通话和英文，喜欢做中餐和烘焙。',
+    role_line: '博士候选人',
+    m_recipes: '我的菜谱',
+    m_pub: '论文',
+    m_exp: '经历',
+    m_service: '服务与荣誉',
+    m_about: '关于',
     affiliation: '<strong>博士候选人</strong><br>跨学科研究<br>不列颠哥伦比亚大学 (UBC)',
     // Nav
     nav_about: '<span class="nav-num">01</span>关于',
@@ -1267,7 +1428,8 @@ const i18n = {
     h_projects: '参与资助科研项目',
     projects_content: '<div style="margin-bottom:14px;"><strong>学生研究员</strong> · <strong>加拿大社会科学与人文研究委员会 (SSHRC) 洞察基金</strong>（2025 – 2027 · CAD $313,360）<br><span style="color:var(--text);"><em>Okanagan WaterFutures: Experiential Games for Water Responsibility</em></span><br><span style="font-size:13px; color:var(--text-secondary);">项目负责人 / 合作研究员：Aleksandra Dulic 博士、Miles Thorogood 博士、Patricia Lasserre 博士、Anna Warwick · 资助期 2023 – 2027</span></div><div><strong>学生研究员</strong> · <strong>加拿大自然科学与工程研究委员会 (NSERC) CREATE 合作研究与培训计划</strong>（2025 – 2027 · CAD $4,184,800 · $1.65M NSERC + $1M UBC + $2.4M 行业资助）<br><span style="color:var(--text);"><em>Immersive Technologies (CITech)</em></span><br><span style="font-size:13px; color:var(--text-secondary);">项目总监：Abbas Sadeghzadeh Milani 博士 · 合作研究团队：Joan Bottorff 博士、John Braun 博士、Kenneth Chau 博士、Aleksandra Dulic 博士、Fatemeh Fard 博士、Mohammad Khalad Hasan 博士、Zheng Liu 博士、Homayoun Najjaran 博士、Brodie Sakakibara 博士、Patricia Lasserre 博士 · 项目期 2021 – 2027</span></div>',
     h_news: '最新动态',
-    news_list: '<li><span class="news-date">2026年11月</span><span class="news-text">加入<strong>国际计算机学会智能用户界面会议 (ACM IUI) 2027</strong>「海报与演示 (Posters &amp; Demos) 分会」<strong>程序委员会</strong><span class="badge green">预告</span></span></li><li><span class="news-date">2026年10月</span><span class="news-text">通过<strong>博士候选人资格考试（Candidacy Examination）</strong>，正式成为<strong>博士候选人 (Ph.D. Candidate)</strong></span></li><li><span class="news-date">2026年10月</span><span class="news-text">两篇论文被 <strong>ACM CHI PLAY 2026</strong>（英国约克，11月）录用，并已正式出版于 CHI PLAY 2026 论文集（Companion Proceedings）：<strong><em>「你注定无法获胜」：数字游戏中的剧本式失败分类学</em></strong>（<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>）与<strong><em>以声为分：设计作为具身音乐奖励的渐进式音频分层</em></strong>（<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>）</span></li><li><span class="news-date">2026年9月</span><span class="news-text">加入「<strong>Gen AI in the Circle: Honouring Indigenous Voices</strong>」项目，任<strong>研究生研究与开放教育资源助理</strong>，参与 <strong>UBC 奥肯纳根校区图书馆</strong>与<strong>教学与学习中心</strong>的开放教育资源建设，主题为生成式人工智能与原住民知识体系</span></li><li><span class="news-date">2026年7月</span><span class="news-text">担任<strong>上海大学 — 温哥华电影学院 (VFS)</strong>「游戏UI/UX设计」课程<strong>讲师</strong>，在上海讲授游戏界面设计与 Figma 生产流程 — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">课程材料 →</a></span></li><li><span class="news-date">2026年7月</span><span class="news-text">在<strong>ACM SIGGRAPH 2026 教育者论坛</strong>（洛杉矶会议中心）完成 <strong><em>Beaver World：以地方性互动仿真推动气候教育的去殖民化</em></strong> 20分钟受邀演讲</span></li><li><span class="news-date">2026年6月</span><span class="news-text">在爱尔兰<strong>数字游戏研究协会年会 (DiGRA) 2026</strong> 完成博士联盟与教育分会报告</span></li><li><span class="news-date">2026年6月</span><span class="news-text">三篇论文在<strong>数字游戏研究协会年会 (DiGRA) 2026</strong>发表：<em>生态游戏中缺席的教师</em>、<em>从资源到亲属</em>（第一作者），<em>VR 游戏设计中的超写实追求</em>（合著）</span></li><li><span class="news-date">2026年6月</span><span class="news-text">在蒙特利尔<strong>国际人机交互大会 (HCII) 2026</strong>（蒙特利尔会议中心）完成首作论文 <em>生态共情图谱</em> 的口头报告（三篇论文由 Springer LNCS/CCIS 出版）</span></li><li><span class="news-date">2026年4月</span><span class="news-text">获 <strong>国际计算机学会人因与计算系统会议 (ACM CHI) 2026</strong> 一项<strong>杰出审稿人</strong>荣誉</span></li><li><span class="news-date">2026年3月</span><span class="news-text">论文发表于 <strong>Sustainability</strong>：<a href="https://doi.org/10.3390/su18052305" target="_blank">游戏化学习促进环境韧性的系统综述</a></span></li><li><span class="news-date">2025年8月</span><span class="news-text">在温哥华 <strong>ACM 计算机图形与交互技术会议 (SIGGRAPH) 2025</strong> 发表 —「身体在场，思绪漫游」（Birds of a Feather 分会）</span></li><li><span class="news-date">2025年4月</span><span class="news-text">获 <strong>国际计算机学会人因与计算系统会议 (ACM CHI) 2025</strong> 两项<strong>杰出审稿人</strong>荣誉</span></li>',
+    h_news_top: '最新动态',
+    news_list: '<li><span class="news-date">2026年11月</span><span class="news-text">🔍 加入<strong>国际计算机学会智能用户界面会议 (ACM IUI) 2027</strong>「海报与演示 (Posters &amp; Demos) 分会」<strong>程序委员会</strong><span class="badge green">预告</span></span></li><li><span class="news-date">2026年10月</span><span class="news-text">🎓 通过<strong>博士候选人资格考试（Candidacy Examination）</strong>，正式成为<strong>博士候选人 (Ph.D. Candidate)</strong></span></li><li><span class="news-date">2026年10月</span><span class="news-text">📄 两篇论文被 <strong>ACM CHI PLAY 2026</strong>（英国约克，11月）录用，并已正式出版于 CHI PLAY 2026 论文集（Companion Proceedings）：<strong><em>「你注定无法获胜」：数字游戏中的剧本式失败分类学</em></strong>（<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>）与<strong><em>以声为分：设计作为具身音乐奖励的渐进式音频分层</em></strong>（<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>）</span></li><li><span class="news-date">2026年9月</span><span class="news-text">💼 加入「<strong>Gen AI in the Circle: Honouring Indigenous Voices</strong>」项目，任<strong>研究生研究与开放教育资源助理</strong>，参与 <strong>UBC 奥肯纳根校区图书馆</strong>与<strong>教学与学习中心</strong>的开放教育资源建设，主题为生成式人工智能与原住民知识体系</span></li><li><span class="news-date">2026年7月</span><span class="news-text">👩‍🏫 担任<strong>上海大学 — 温哥华电影学院 (VFS)</strong>「游戏UI/UX设计」课程<strong>讲师</strong>，在上海讲授游戏界面设计与 Figma 生产流程 — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">课程材料 →</a></span></li><li><span class="news-date">2026年7月</span><span class="news-text">🎤 在<strong>ACM SIGGRAPH 2026 教育者论坛</strong>（洛杉矶会议中心）完成 <strong><em>Beaver World：以地方性互动仿真推动气候教育的去殖民化</em></strong> 20分钟受邀演讲</span></li><li><span class="news-date">2026年6月</span><span class="news-text">🎤 在爱尔兰<strong>数字游戏研究协会年会 (DiGRA) 2026</strong> 完成博士联盟与教育分会报告</span></li><li><span class="news-date">2026年6月</span><span class="news-text">📄 三篇论文在<strong>数字游戏研究协会年会 (DiGRA) 2026</strong>发表：<em>生态游戏中缺席的教师</em>、<em>从资源到亲属</em>（第一作者），<em>VR 游戏设计中的超写实追求</em>（合著）</span></li><li><span class="news-date">2026年6月</span><span class="news-text">🎤 在蒙特利尔<strong>国际人机交互大会 (HCII) 2026</strong>（蒙特利尔会议中心）完成首作论文 <em>生态共情图谱</em> 的口头报告（三篇论文由 Springer LNCS/CCIS 出版）</span></li><li><span class="news-date">2026年4月</span><span class="news-text">🏆 获 <strong>国际计算机学会人因与计算系统会议 (ACM CHI) 2026</strong> 一项<strong>杰出审稿人</strong>荣誉</span></li><li><span class="news-date">2026年3月</span><span class="news-text">📄 论文发表于 <strong>Sustainability</strong>：<a href="https://doi.org/10.3390/su18052305" target="_blank">游戏化学习促进环境韧性的系统综述</a></span></li><li><span class="news-date">2025年8月</span><span class="news-text">🎤 在温哥华 <strong>ACM 计算机图形与交互技术会议 (SIGGRAPH) 2025</strong> 发表 —「身体在场，思绪漫游」（Birds of a Feather 分会）</span></li><li><span class="news-date">2025年4月</span><span class="news-text">🏆 获 <strong>国际计算机学会人因与计算系统会议 (ACM CHI) 2025</strong> 两项<strong>杰出审稿人</strong>荣誉</span></li>',
     // Research
     h_research: '研究',
     sub_research: '通过 Okanagan 在地研究，为环境韧性设计教育游戏',
@@ -1330,6 +1492,10 @@ function setLang(lang) {
   if (cvLink) {
     cvLink.href = lang === 'cn' ? 'YuanyuanXu_CV_CN.pdf' : 'YuanyuanXu_CV.pdf';
   }
+  const mCv = document.getElementById('m-cv');
+  if (mCv) mCv.href = lang === 'cn' ? 'YuanyuanXu_CV_CN.pdf' : 'YuanyuanXu_CV.pdf';
+  const mRec = document.getElementById('m-recipes');
+  if (mRec) mRec.href = 'recipes/?lang=' + lang;
   // Update page title
   document.title = lang === 'cn' ? '徐园园 — 设计研究者' : 'Yuanyuan Xu — Design Researcher';
   // Switch to sans-serif for Chinese
@@ -1364,7 +1530,32 @@ function setLang(lang) {
   });
   // Swap name display prominence based on language
   document.body.classList.toggle('lang-cn', lang === 'cn');
+  buildNews();
 }
+
+// Desktop: latest 3 news under the intro, the rest behind a More button
+let newsOpen = false;
+function buildNews() {
+  const src = document.querySelectorAll('#about .news-list li');
+  const top = document.querySelector('.d-news .d-top');
+  const rest = document.querySelector('.d-news .d-rest');
+  if (!top || !rest) return;
+  top.innerHTML = ''; rest.innerHTML = '';
+  src.forEach((li, i) => (i < 3 ? top : rest).appendChild(li.cloneNode(true)));
+  setNewsBtn();
+}
+function setNewsBtn() {
+  const rest = document.querySelector('.d-news .d-rest');
+  const btn = document.querySelector('.d-more-btn');
+  const n = rest.children.length;
+  rest.hidden = !newsOpen;
+  btn.style.display = n ? '' : 'none';
+  const cn = document.body.classList.contains('lang-cn');
+  btn.textContent = newsOpen ? (cn ? '收起' : 'Show less') : (cn ? '更多（' + n + ' 条）' : 'More (' + n + ')');
+}
+function toggleNews() { newsOpen = !newsOpen; setNewsBtn(); }
+document.addEventListener('DOMContentLoaded', buildNews);
+if (document.readyState !== 'loading') buildNews();
 
 </script>
 
