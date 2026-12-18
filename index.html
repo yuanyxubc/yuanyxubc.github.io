@@ -372,6 +372,8 @@ body.lang-cn .name-block .cn-name {
   font-weight: 500;
 }
 
+body.lang-cn .news-date { font-family: var(--font-cn); font-size: 13px; }
+
 .news-text {
   font-size: 14.5px;
   line-height: 1.55;
@@ -724,14 +726,14 @@ body.lang-cn .name-block .cn-name {
 /* Desktop: latest news under the intro; phones keep the one-screen layout */
 .d-news { display: none; }
 @media (min-width: 601px) {
-  .d-news { display: block; order: 3; margin: 28px 0 0; }
+  .d-news { display: block; order: 4; margin: 28px 0 0; }
   .d-news-h { font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-secondary); margin: 0 0 6px; font-family: var(--font-body); }
   body.lang-cn .d-news-h { letter-spacing: 2px; }
   .d-news .news-list { margin: 0; }
   .d-more-btn { margin-top: 8px; background: none; border: 0; padding: 4px 0; font: inherit; font-size: 15px; color: var(--accent); cursor: pointer; }
   .d-more-btn:hover { text-decoration: underline; }
-  .sidebar-links { order: 4; }
-  .m-list { order: 5; }
+  .m-list { order: 3; }
+  .sidebar-links { order: 5; }
   #about h3[data-i18n="h_news"], #about .news-list { display: none; }
 }
 
@@ -830,8 +832,8 @@ body.lang-cn #about h2, body.lang-cn #publications h2, body.lang-cn #experience 
     University of British Columbia
   </div>
   <p class="m-desc" data-i18n="m_desc">Game-based learning and learning outcome evaluation</p>
-  <p class="m-intro m-short" data-i18n="m_intro">I am a Ph.D. candidate in Interdisciplinary Studies at University of British Columbia. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking.</p>
-  <p class="m-intro m-long" data-i18n="m_intro_long">I am a Ph.D. candidate in Interdisciplinary Studies at University of British Columbia, co-supervised by Dr. Aleksandra Dulic and Dr. Patricia Lasserre. As a student researcher, I take part in two major Canadian federally funded projects: the SSHRC Insight Grant Okanagan WaterFutures, and the NSERC CREATE training program CITech. Before UBC, I earned a Master of Engineering in Design from Tongji University's College of Design and Innovation. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking.</p>
+  <p class="m-intro m-short" data-i18n="m_intro">I am a Ph.D. candidate in Interdisciplinary Studies at University of British Columbia. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking. Here are <a href="recipes/?lang=en">my recipes</a>.</p>
+  <p class="m-intro m-long" data-i18n="m_intro_long">I am a Ph.D. candidate in Interdisciplinary Studies at University of British Columbia, co-supervised by Dr. Aleksandra Dulic and Dr. Patricia Lasserre. As a student researcher, I take part in two major Canadian federally funded projects: the SSHRC Insight Grant Okanagan WaterFutures, and the NSERC CREATE training program CITech. Before UBC, I earned a Master of Engineering in Design from Tongji University's College of Design and Innovation. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking. Here are <a href="recipes/?lang=en">my recipes</a>.</p>
   <div class="d-news">
     <h3 class="d-news-h" data-i18n="h_news_top">News</h3>
     <ul class="news-list d-top"></ul>
@@ -885,9 +887,9 @@ body.lang-cn #about h2, body.lang-cn #publications h2, body.lang-cn #experience 
   <h2 data-i18n="h_about">About</h2>
 
   <p class="about-intro" data-i18n="about_intro">
-    My family name is Xu, pronounced <em>shoo</em>, and my given name is Yuanyuan (园园), pronounced <em>yoo-en yoo-en</em>. <a href="#" class="say-link" onclick="nameMenu(this); return false;">🔊 Click here to hear my name.</a> You can also call me <strong>Yuany</strong>, like the Chinese currency YUAN 💴. 园 means garden, a homophone of 圆 (wholeness), which ties to my birthday: I was born on the Lantern Festival 🌕, the night of the fullest moon. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking. In my view, cooking and research have a lot in common. Here are <a href="recipes/?lang=en">my recipes</a>.<br><br>
-    I am a Ph.D. candidate in Interdisciplinary Studies at <a href="https://ok.ubc.ca" target="_blank">University of British Columbia</a>, co-supervised by <a href="https://fccs.ok.ubc.ca/about/contact/aleksandra-dulic/" target="_blank">Dr. Aleksandra Dulic</a> and <a href="https://cmps.ok.ubc.ca/about/contact/patricia-lasserre/" target="_blank">Dr. Patricia Lasserre</a>. As a student researcher, I take part in two major Canadian federally funded projects: the SSHRC Insight Grant Okanagan WaterFutures, and the NSERC CREATE training program CITech. Before UBC, I earned a Master of Engineering in Design from <a href="https://dc.tongji.edu.cn" target="_blank">Tongji University's College of Design and Innovation</a>. My research has been published at IEEE and ACM conferences; my paper Beaver World was presented at the ACM SIGGRAPH 2026 Educator's Forum. Two short papers appear in the ACM CHI PLAY 2026 Companion Proceedings.<br><br>
-    My research focuses on game-based learning, in particular how to evaluate educational games and the learning outcomes they produce.
+    My family name is Xu, pronounced <em>shoo</em>, and my given name is Yuanyuan (园园), pronounced <em>yoo-en yoo-en</em>. <a href="#" class="say-link" onclick="nameMenu(this); return false;">🔊 Click here to hear my name.</a> You can also call me <strong>Yuany</strong>, like the Chinese currency YUAN 💴. 园 means garden, a homophone of 圆 (wholeness), which ties to my birthday: I was born on the Lantern Festival 🌕, the night of the fullest moon. I speak Shanghainese, Mandarin, and English, and I love cooking Chinese food and baking. Here are <a href="recipes/?lang=en">my recipes</a>.<br><br>
+    I am a fully funded Ph.D. candidate in Interdisciplinary Studies at <a href="https://ok.ubc.ca" target="_blank">University of British Columbia</a>, co-supervised by <a href="https://fccs.ok.ubc.ca/about/contact/aleksandra-dulic/" target="_blank">Dr. Aleksandra Dulic</a> and <a href="https://cmps.ok.ubc.ca/about/contact/patricia-lasserre/" target="_blank">Dr. Patricia Lasserre</a>, and a lecturer in Game UI/UX Design for the Shanghai University and Vancouver Film School (VFS) joint program in Shanghai. I have also worked as a teaching assistant at University of British Columbia and East China University of Science and Technology. <a href="#" onclick="goTeaching(); return false;">See all my teaching experience →</a> My research focuses on game-based learning, in particular how to evaluate educational games and the learning outcomes they produce.<br><br>
+    As a student researcher, I work on two Canadian federally funded projects: Okanagan WaterFutures (SSHRC Insight Grant) and CITech, an NSERC CREATE training program in immersive technologies. I hold a Master of Engineering in Design from <a href="https://dc.tongji.edu.cn" target="_blank">Tongji University's College of Design and Innovation</a>. My work appears at IEEE and ACM venues, including the ACM SIGGRAPH 2026 Educator's Forum and the ACM CHI PLAY 2026 Companion Proceedings.
   </p>
 
   <div class="research-keywords" data-i18n="about_keywords">
@@ -923,55 +925,55 @@ body.lang-cn #about h2, body.lang-cn #publications h2, body.lang-cn #experience 
   <ul class="news-list" data-i18n="news_list">
     <li>
       <span class="news-date">Nov 2026</span>
-      <span class="news-text">🔍 Joining the <strong>Program Committee</strong> for the <strong>Posters &amp; Demos tracks</strong> at the <strong>ACM Conference on Intelligent User Interfaces (ACM IUI) 2027</strong><span class="badge green">Upcoming</span></span>
+      <span class="news-text">🔍 Joining the Program Committee for the Posters &amp; Demos tracks at the ACM Conference on Intelligent User Interfaces (ACM IUI) 2027<span class="badge green">Upcoming</span></span>
     </li>
     <li>
       <span class="news-date">Oct 2026</span>
-      <span class="news-text">🎓 Passed the <strong>Ph.D. candidacy examination</strong> on <strong>30 October 2026</strong> — now a <strong>Ph.D. Candidate</strong> in Interdisciplinary Studies at UBC</span>
+      <span class="news-text">🎓 Passed the Ph.D. candidacy examination on 30 October 2026 — now a Ph.D. Candidate in Interdisciplinary Studies at UBC</span>
     </li>
     <li>
       <span class="news-date">Oct 2026</span>
-      <span class="news-text">📄 Two papers accepted at <strong>ACM CHI PLAY 2026</strong> (York, UK, Nov 2026) are now published in the <strong>Companion Proceedings of CHI PLAY 2026</strong>: <strong><em>"You Were Never Meant to Win": A Taxonomy of Scripted Loss in Digital Games</em></strong> (<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>) and <strong><em>Sound as the Score: Designing Progressive Audio Layering as Embodied Music Reward</em></strong> (<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>)</span>
+      <span class="news-text">📄 Two papers accepted at ACM CHI PLAY 2026 (York, UK, Nov 2026) are now published in the Companion Proceedings of CHI PLAY 2026: <em>"You Were Never Meant to Win": A Taxonomy of Scripted Loss in Digital Games</em> (<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>) and <em>Sound as the Score: Designing Progressive Audio Layering as Embodied Music Reward</em> (<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>)</span>
     </li>
     <li>
       <span class="news-date">Sep 2026</span>
-      <span class="news-text">💼 Joined <strong>Gen AI in the Circle: Honouring Indigenous Voices</strong> as a <strong>Graduate Research and OER Assistant</strong> at the <strong>UBC Okanagan Library</strong> and the <strong>Centre for Teaching and Learning</strong> — building an open educational resource on generative AI and Indigenous knowledge systems</span>
+      <span class="news-text">💼 Joined Gen AI in the Circle: Honouring Indigenous Voices as a Graduate Research and OER Assistant at the UBC Okanagan Library and the Centre for Teaching and Learning — building an open educational resource on generative AI and Indigenous knowledge systems</span>
     </li>
     <li>
       <span class="news-date">Jul 2026</span>
-      <span class="news-text">👩‍🏫 Served as <strong>Lecturer</strong> for <strong>Game UI/UX Design</strong> at <strong>Shanghai University — Vancouver Film School (VFS)</strong>, teaching game interface design and Figma workflow in Shanghai — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">Course Materials →</a></span>
+      <span class="news-text">👩‍🏫 Served as Lecturer for Game UI/UX Design at Shanghai University — Vancouver Film School (VFS), teaching game interface design and Figma workflow in Shanghai — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">Course Materials →</a></span>
     </li>
     <li>
       <span class="news-date">Jul 2026</span>
-      <span class="news-text">🎤 Presented <strong><em>Beaver World: Decolonizing Climate Education through Place-Based Interactive Simulation</em></strong> at <strong>ACM SIGGRAPH 2026 Educator's Forum</strong>, Los Angeles Convention Center — 20-minute invited talk</span>
+      <span class="news-text">🎤 Presented <em>Beaver World: Decolonizing Climate Education through Place-Based Interactive Simulation</em> at ACM SIGGRAPH 2026 Educator's Forum, Los Angeles Convention Center — 20-minute invited talk</span>
     </li>
     <li>
       <span class="news-date">Jun 2026</span>
-      <span class="news-text">🎤 Presented at the <strong>Digital Games Research Association Conference (DiGRA) 2026</strong> in Ireland — Doctoral Consortium and Education Session</span>
+      <span class="news-text">🎤 Presented at the Digital Games Research Association Conference (DiGRA) 2026 in Ireland — Doctoral Consortium and Education Session</span>
     </li>
     <li>
       <span class="news-date">Jun 2026</span>
-      <span class="news-text">📄 Three papers presented at the <strong>Digital Games Research Association Conference (DiGRA) 2026</strong>: <em>The Absent Teacher in Eco-Games</em>, <em>From Resource to Kin</em> (first-authored), and <em>Re-evaluating Hyper-Realism in VR Game Design</em> (co-authored)</span>
+      <span class="news-text">📄 Three papers presented at the Digital Games Research Association Conference (DiGRA) 2026: <em>The Absent Teacher in Eco-Games</em>, <em>From Resource to Kin</em> (first-authored), and <em>Re-evaluating Hyper-Realism in VR Game Design</em> (co-authored)</span>
     </li>
     <li>
       <span class="news-date">Jun 2026</span>
-      <span class="news-text">🎤 Presented <em>Mapping Ecological Empathy</em> at <strong>HCI International Conference (HCII) 2026</strong>, Palais des congrès de Montréal (three papers published in Springer LNCS/CCIS)</span>
+      <span class="news-text">🎤 Presented <em>Mapping Ecological Empathy</em> at HCI International Conference (HCII) 2026, Palais des congrès de Montréal (three papers published in Springer LNCS/CCIS)</span>
     </li>
     <li>
       <span class="news-date">Apr 2026</span>
-      <span class="news-text">🏆 Received a <strong>Special Recognition for Outstanding Reviewing</strong> at <strong>ACM Conference on Human Factors in Computing Systems (CHI) 2026</strong></span>
+      <span class="news-text">🏆 Received a Special Recognition for Outstanding Reviewing at ACM Conference on Human Factors in Computing Systems (CHI) 2026</span>
     </li>
     <li>
       <span class="news-date">Mar 2026</span>
-      <span class="news-text">📄 Paper published in <strong>Sustainability</strong>: <a href="https://doi.org/10.3390/su18052305" target="_blank">systematic review on game-based learning for environmental resilience</a></span>
+      <span class="news-text">📄 Paper published in Sustainability: <a href="https://doi.org/10.3390/su18052305" target="_blank">systematic review on game-based learning for environmental resilience</a></span>
     </li>
     <li>
       <span class="news-date">Aug 2025</span>
-      <span class="news-text">🎤 Presented at <strong>ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques (SIGGRAPH) 2025</strong>, Vancouver — "Situated Bodies, Wandering Minds" (Birds of a Feather Session)</span>
+      <span class="news-text">🎤 Presented at ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques (SIGGRAPH) 2025, Vancouver — "Situated Bodies, Wandering Minds" (Birds of a Feather Session)</span>
     </li>
     <li>
       <span class="news-date">Apr 2025</span>
-      <span class="news-text">🏆 Received two <strong>Special Recognitions for Outstanding Reviewing</strong> at <strong>ACM Conference on Human Factors in Computing Systems (CHI) 2025</strong></span>
+      <span class="news-text">🏆 Received two Special Recognitions for Outstanding Reviewing at ACM Conference on Human Factors in Computing Systems (CHI) 2025</span>
     </li>
   </ul>
 </section>
@@ -1399,14 +1401,22 @@ function mShow(id) {
   if (window.innerWidth <= 600) setTimeout(() => document.getElementById(id).scrollIntoView({ behavior: 'smooth' }), 350);
 }
 
+function goTeaching() {
+  mShow('experience');
+  setTimeout(() => {
+    const h = [...document.querySelectorAll('#experience h4')].find(e => /Teaching|教学/.test(e.textContent));
+    if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 500);
+}
+
 /* ── i18n Translation System ── */
 const i18n = {
   cn: {
     // Sidebar
     tagline: '游戏化学习',
     m_desc: '游戏化学习与学习成效评估',
-    m_intro: '我是 UBC 跨学科研究博士候选人。我说上海话、普通话和英文，喜欢做中餐和烘焙。',
-    m_intro_long: '我是 UBC 跨学科研究博士候选人，联合导师为 Aleksandra Dulic 博士和 Patricia Lasserre 博士。我作为学生研究员参与加拿大联邦重点资助项目：SSHRC 洞察基金 Okanagan WaterFutures，以及 NSERC CREATE 合作研究培训计划 CITech。此前我在同济大学设计创意学院获得机械硕士专业学位。我说上海话、普通话和英文，喜欢做中餐和烘焙。',
+    m_intro: '我是 UBC 跨学科研究博士候选人。我说上海话、普通话和英文，喜欢做中餐和烘焙。这里是<a href="recipes/?lang=cn">我的菜谱</a>。',
+    m_intro_long: '我是 UBC 跨学科研究博士候选人，联合导师为 Aleksandra Dulic 博士和 Patricia Lasserre 博士。我作为学生研究员参与加拿大联邦重点资助项目：SSHRC 洞察基金 Okanagan WaterFutures，以及 NSERC CREATE 合作研究培训计划 CITech。此前我在同济大学设计创意学院获得机械硕士专业学位。我说上海话、普通话和英文，喜欢做中餐和烘焙。这里是<a href="recipes/?lang=cn">我的菜谱</a>。',
     role_line: '博士候选人',
     m_recipes: '我的菜谱',
     m_pub: '论文',
@@ -1421,7 +1431,7 @@ const i18n = {
     nav_service: '<span class="nav-num">04</span>服务与荣誉',
     // About
     h_about: '关于',
-    about_intro: '我叫徐园园（<a href="#" class="say-link" onclick="nameMenu(this); return false;">🔊 点击这里，听我的名字</a>），上海人，生于元宵节 🌕。我说上海话、普通话和英文，喜欢做中餐和烘焙。在我看来，做菜和做研究有许多相似之处。这里是<a href="recipes/?lang=cn">我的菜谱</a>。<br><br>我是 UBC 跨学科研究博士候选人，联合导师为<a href="https://fccs.ok.ubc.ca/about/contact/aleksandra-dulic/" target="_blank">Aleksandra Dulic 博士</a>和<a href="https://cmps.ok.ubc.ca/about/contact/patricia-lasserre/" target="_blank">Patricia Lasserre 博士</a>。我作为学生研究员参与加拿大联邦重点资助项目：加拿大社会科学与人文研究委员会 SSHRC 洞察基金 Okanagan WaterFutures，以及加拿大自然科学与工程研究委员会 NSERC CREATE 合作研究培训计划 CITech。此前我在<a href="https://dc.tongji.edu.cn" target="_blank">同济大学设计创意学院</a>获得机械硕士专业学位。研究发表于 IEEE 与 ACM 会议；论文《Beaver World》于 ACM SIGGRAPH 2026 教育者论坛演讲。两篇短篇收录于 ACM CHI PLAY 2026 论文集。<br><br>我的研究聚焦游戏化学习，重点是如何评估教育游戏，以及游戏带来的学习成效。',
+    about_intro: '我叫徐园园（<a href="#" class="say-link" onclick="nameMenu(this); return false;">🔊 点击这里，听我的名字</a>），上海人，生于元宵节 🌕。我说上海话、普通话和英文，喜欢做中餐和烘焙。这里是<a href="recipes/?lang=cn">我的菜谱</a>。<br><br>我是 UBC 跨学科研究全奖博士候选人，联合导师为<a href="https://fccs.ok.ubc.ca/about/contact/aleksandra-dulic/" target="_blank">Aleksandra Dulic 博士</a>和<a href="https://cmps.ok.ubc.ca/about/contact/patricia-lasserre/" target="_blank">Patricia Lasserre 博士</a>；同时担任上海大学与温哥华电影学院 (VFS) 合作项目的游戏 UI/UX 设计讲师，在上海授课。此外，我曾在 UBC 和华东理工大学担任助教。<a href="#" onclick="goTeaching(); return false;">查看我的全部教学经历 →</a>我的研究聚焦游戏化学习，重点是如何评估教育游戏，以及游戏带来的学习成效。<br><br>我作为学生研究员参与两项加拿大联邦资助项目：Okanagan WaterFutures（SSHRC 洞察基金）和沉浸式技术合作研究培训计划 CITech（NSERC CREATE）。硕士毕业于<a href="https://dc.tongji.edu.cn" target="_blank">同济大学设计创意学院</a>，获机械硕士专业学位。研究发表于 IEEE 与 ACM 会议，包括 ACM SIGGRAPH 2026 教育者论坛和 ACM CHI PLAY 2026 论文集。',
     about_keywords: '<span>游戏化学习</span><span>学习成效评估</span>',
     h_supervisors: '导师委员会',
     supervisors_content: '<strong>联合导师</strong><br><a href="https://fccs.ok.ubc.ca/about/contact/aleksandra-dulic/" target="_blank">Aleksandra Dulic 博士</a> · 教授，创意与批判研究学院，UBC<br><a href="https://cmps.ok.ubc.ca/about/contact/patricia-lasserre/" target="_blank">Patricia Lasserre 博士</a> · 副教授，计算机科学系，欧文·K·巴伯理学院，UBC<br><br><strong>委员会成员</strong><br><a href="https://cmps.ok.ubc.ca/about/contact/pourang-irani/" target="_blank">Pourang Irani 博士</a> · 教授，计算机科学系，欧文·K·巴伯理学院，UBC<br><a href="https://cmps.ok.ubc.ca/about/contact/khalad-hasan/" target="_blank">Mohammad Khalad Hasan 博士</a> · 副教授，计算机科学系，欧文·K·巴伯理学院，UBC',
@@ -1429,7 +1439,7 @@ const i18n = {
     projects_content: '<div style="margin-bottom:14px;"><strong>学生研究员</strong> · <strong>加拿大社会科学与人文研究委员会 (SSHRC) 洞察基金</strong>（2025 – 2027 · CAD $313,360）<br><span style="color:var(--text);"><em>Okanagan WaterFutures: Experiential Games for Water Responsibility</em></span><br><span style="font-size:13px; color:var(--text-secondary);">项目负责人 / 合作研究员：Aleksandra Dulic 博士、Miles Thorogood 博士、Patricia Lasserre 博士、Anna Warwick · 资助期 2023 – 2027</span></div><div><strong>学生研究员</strong> · <strong>加拿大自然科学与工程研究委员会 (NSERC) CREATE 合作研究与培训计划</strong>（2025 – 2027 · CAD $4,184,800 · $1.65M NSERC + $1M UBC + $2.4M 行业资助）<br><span style="color:var(--text);"><em>Immersive Technologies (CITech)</em></span><br><span style="font-size:13px; color:var(--text-secondary);">项目总监：Abbas Sadeghzadeh Milani 博士 · 合作研究团队：Joan Bottorff 博士、John Braun 博士、Kenneth Chau 博士、Aleksandra Dulic 博士、Fatemeh Fard 博士、Mohammad Khalad Hasan 博士、Zheng Liu 博士、Homayoun Najjaran 博士、Brodie Sakakibara 博士、Patricia Lasserre 博士 · 项目期 2021 – 2027</span></div>',
     h_news: '最新动态',
     h_news_top: '最新动态',
-    news_list: '<li><span class="news-date">2026年11月</span><span class="news-text">🔍 加入<strong>国际计算机学会智能用户界面会议 (ACM IUI) 2027</strong>「海报与演示 (Posters &amp; Demos) 分会」<strong>程序委员会</strong><span class="badge green">预告</span></span></li><li><span class="news-date">2026年10月</span><span class="news-text">🎓 通过<strong>博士候选人资格考试（Candidacy Examination）</strong>，正式成为<strong>博士候选人 (Ph.D. Candidate)</strong></span></li><li><span class="news-date">2026年10月</span><span class="news-text">📄 两篇论文被 <strong>ACM CHI PLAY 2026</strong>（英国约克，11月）录用，并已正式出版于 CHI PLAY 2026 论文集（Companion Proceedings）：<strong><em>「你注定无法获胜」：数字游戏中的剧本式失败分类学</em></strong>（<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>）与<strong><em>以声为分：设计作为具身音乐奖励的渐进式音频分层</em></strong>（<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>）</span></li><li><span class="news-date">2026年9月</span><span class="news-text">💼 加入「<strong>Gen AI in the Circle: Honouring Indigenous Voices</strong>」项目，任<strong>研究生研究与开放教育资源助理</strong>，参与 <strong>UBC 奥肯纳根校区图书馆</strong>与<strong>教学与学习中心</strong>的开放教育资源建设，主题为生成式人工智能与原住民知识体系</span></li><li><span class="news-date">2026年7月</span><span class="news-text">👩‍🏫 担任<strong>上海大学 — 温哥华电影学院 (VFS)</strong>「游戏UI/UX设计」课程<strong>讲师</strong>，在上海讲授游戏界面设计与 Figma 生产流程 — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">课程材料 →</a></span></li><li><span class="news-date">2026年7月</span><span class="news-text">🎤 在<strong>ACM SIGGRAPH 2026 教育者论坛</strong>（洛杉矶会议中心）完成 <strong><em>Beaver World：以地方性互动仿真推动气候教育的去殖民化</em></strong> 20分钟受邀演讲</span></li><li><span class="news-date">2026年6月</span><span class="news-text">🎤 在爱尔兰<strong>数字游戏研究协会年会 (DiGRA) 2026</strong> 完成博士联盟与教育分会报告</span></li><li><span class="news-date">2026年6月</span><span class="news-text">📄 三篇论文在<strong>数字游戏研究协会年会 (DiGRA) 2026</strong>发表：<em>生态游戏中缺席的教师</em>、<em>从资源到亲属</em>（第一作者），<em>VR 游戏设计中的超写实追求</em>（合著）</span></li><li><span class="news-date">2026年6月</span><span class="news-text">🎤 在蒙特利尔<strong>国际人机交互大会 (HCII) 2026</strong>（蒙特利尔会议中心）完成首作论文 <em>生态共情图谱</em> 的口头报告（三篇论文由 Springer LNCS/CCIS 出版）</span></li><li><span class="news-date">2026年4月</span><span class="news-text">🏆 获 <strong>国际计算机学会人因与计算系统会议 (ACM CHI) 2026</strong> 一项<strong>杰出审稿人</strong>荣誉</span></li><li><span class="news-date">2026年3月</span><span class="news-text">📄 论文发表于 <strong>Sustainability</strong>：<a href="https://doi.org/10.3390/su18052305" target="_blank">游戏化学习促进环境韧性的系统综述</a></span></li><li><span class="news-date">2025年8月</span><span class="news-text">🎤 在温哥华 <strong>ACM 计算机图形与交互技术会议 (SIGGRAPH) 2025</strong> 发表 —「身体在场，思绪漫游」（Birds of a Feather 分会）</span></li><li><span class="news-date">2025年4月</span><span class="news-text">🏆 获 <strong>国际计算机学会人因与计算系统会议 (ACM CHI) 2025</strong> 两项<strong>杰出审稿人</strong>荣誉</span></li>',
+    news_list: '<li><span class="news-date">2026年11月</span><span class="news-text">🔍 加入国际计算机学会智能用户界面会议 (ACM IUI) 2027「海报与演示 (Posters &amp; Demos) 分会」程序委员会<span class="badge green">预告</span></span></li><li><span class="news-date">2026年10月</span><span class="news-text">🎓 通过博士候选人资格考试（Candidacy Examination），正式成为博士候选人 (Ph.D. Candidate)</span></li><li><span class="news-date">2026年10月</span><span class="news-text">📄 两篇论文被 ACM CHI PLAY 2026（英国约克，11月）录用，并已正式出版于 CHI PLAY 2026 论文集（Companion Proceedings）：<em>「你注定无法获胜」：数字游戏中的剧本式失败分类学</em>（<a href="https://doi.org/10.1145/3800965.3834328" target="_blank">doi.org/10.1145/3800965.3834328</a>）与<em>以声为分：设计作为具身音乐奖励的渐进式音频分层</em>（<a href="https://doi.org/10.1145/3800965.3834330" target="_blank">doi.org/10.1145/3800965.3834330</a>）</span></li><li><span class="news-date">2026年9月</span><span class="news-text">💼 加入「Gen AI in the Circle: Honouring Indigenous Voices」项目，任研究生研究与开放教育资源助理，参与 UBC 奥肯纳根校区图书馆与教学与学习中心的开放教育资源建设，主题为生成式人工智能与原住民知识体系</span></li><li><span class="news-date">2026年7月</span><span class="news-text">👩‍🏫 担任上海大学 — 温哥华电影学院 (VFS)「游戏UI/UX设计」课程讲师，在上海讲授游戏界面设计与 Figma 生产流程 — <a href="teaching/shvfs/UIUX_02_材料索引.html" target="_blank">课程材料 →</a></span></li><li><span class="news-date">2026年7月</span><span class="news-text">🎤 在ACM SIGGRAPH 2026 教育者论坛（洛杉矶会议中心）完成 <em>Beaver World：以地方性互动仿真推动气候教育的去殖民化</em> 20分钟受邀演讲</span></li><li><span class="news-date">2026年6月</span><span class="news-text">🎤 在爱尔兰数字游戏研究协会年会 (DiGRA) 2026 完成博士联盟与教育分会报告</span></li><li><span class="news-date">2026年6月</span><span class="news-text">📄 三篇论文在数字游戏研究协会年会 (DiGRA) 2026发表：<em>生态游戏中缺席的教师</em>、<em>从资源到亲属</em>（第一作者），<em>VR 游戏设计中的超写实追求</em>（合著）</span></li><li><span class="news-date">2026年6月</span><span class="news-text">🎤 在蒙特利尔国际人机交互大会 (HCII) 2026（蒙特利尔会议中心）完成首作论文 <em>生态共情图谱</em> 的口头报告（三篇论文由 Springer LNCS/CCIS 出版）</span></li><li><span class="news-date">2026年4月</span><span class="news-text">🏆 获 国际计算机学会人因与计算系统会议 (ACM CHI) 2026 一项杰出审稿人荣誉</span></li><li><span class="news-date">2026年3月</span><span class="news-text">📄 论文发表于 Sustainability：<a href="https://doi.org/10.3390/su18052305" target="_blank">游戏化学习促进环境韧性的系统综述</a></span></li><li><span class="news-date">2025年8月</span><span class="news-text">🎤 在温哥华 ACM 计算机图形与交互技术会议 (SIGGRAPH) 2025 发表 —「身体在场，思绪漫游」（Birds of a Feather 分会）</span></li><li><span class="news-date">2025年4月</span><span class="news-text">🏆 获 国际计算机学会人因与计算系统会议 (ACM CHI) 2025 两项杰出审稿人荣誉</span></li>',
     // Research
     h_research: '研究',
     sub_research: '通过 Okanagan 在地研究，为环境韧性设计教育游戏',
